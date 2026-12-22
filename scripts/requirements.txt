@@ -1,6 +1,7 @@
 git+https://github.com/dougmet/yamlmd
 git+https://github.com/open-sdg/sdg-build@2.4.0
 frictionless==4.40.8
+petl==1.7.17
 pydantic==1.*
 
 # lxml arrives transitively through sdg-build -> sdmx1 with no upper bound.
